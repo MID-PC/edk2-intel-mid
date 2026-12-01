@@ -7,6 +7,7 @@ This project focuses on making Intel Atom-based Android-only devices that never 
 ## Resources
 
 - [Device support status](Status.md)
+- [Guides](https://github.com/MID-PC/Guides-Docs)
 - [Discord server](https://discord.gg/JcbAUQQqf3)
 
 ## Requirements
@@ -75,10 +76,6 @@ Each successful build writes a flashable boot image to:
 ```
 out/uefi_<device>_<TARGET>.img
 ```
-
-# Guides
-
-Coming Soon
 
 ## Credits
 
